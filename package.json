@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "watch": "node --watch-path=front-page.php --watch-path=header.php --watch-path=footer.php --watch-path=index.php --watch-path=home.js build.cjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/oxide": "^4.3.3",
+    "tailwindcss": "4.3.3"
+  }
+}
